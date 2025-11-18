@@ -15,6 +15,8 @@ public class HomePageTest extends BaseTest {
 	public void getHomePageTitle() {
 		String actualTitle = homePage.getHomePageTitle();
 
+		System.out.println(actualTitle);
+
 		Assert.assertEquals(actualTitle, AppConstant.APP_HOME_TITLE);
 	}
 
