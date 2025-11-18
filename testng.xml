@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<test thread-count="5" name="HomePage">
+		<classes>
+			<class name="com.qa.opencart.test.HomePageTest" />
+		</classes>
+	</test> <!--
+	Test -->
+
+	<test thread-count="5" name="LoginPage">
+		<classes>
+			<class name="com.qa.opencart.test.LoginPageTest"></class>
+		</classes>
+	</test>
+
+	<listeners>
+		<listener class-name="com.qa.opencart.listeners.TestNGListeners"></listener>
+
+	</listeners>
+
+</suite> <!--
+Suite -->
